@@ -11,7 +11,8 @@ Subscription to notifications will be based on the entities that are followed.
 
 #### For *bills* you follow
 
-* activity on that bill (all activity, or only important stuff?)
+* activity on the bill (all activity, or only important stuff?)
+* votes on the bill
 
 #### For *committees* you follow
 
