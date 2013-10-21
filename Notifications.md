@@ -7,16 +7,18 @@ Notifications will be based on entities:
 Subscription to notifications will be based on the entities that are followed.
 
 
-For *bills* you follow:
+### Types of notifications
+
+#### For *bills* you follow
 
 * activity on that bill (all activity, or only important stuff?)
 
-For *committees* you follow:
+#### For *committees* you follow
 
 * when a bill is referred to the committee
 * when a hearing is scheduled
 
-For *legislators* you follow:
+#### For *legislators* you follow
 
 * when legislator sponsors a bill
 
