@@ -23,6 +23,7 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 * Action is taken on a bill I follow (significant actions only)
 * A vote is taken on a bill I follow (significant votes only)
+* A bill I follow is scheduled for floor action
 
 #### For *committees* you follow
 
@@ -30,5 +31,6 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 #### For *legislators* you follow
 
+* Someone I follow sponsors a bill that is scheduled for floor action
 * Someone I follow introduces a bill
 * Someone I follow votes (significant votes only)
