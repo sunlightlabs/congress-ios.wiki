@@ -21,16 +21,14 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 #### For *bills* you follow
 
-* activity on the bill (all activity, or only important stuff?)
-* votes on the bill
+* Action is taken on a bill I follow (significant actions only)
+* A vote is taken on a bill I follow (significant votes only)
 
 #### For *committees* you follow
 
-* when a bill is referred to the committee
-* when a hearing is scheduled
+* A bill is referred to a committee I follow
 
 #### For *legislators* you follow
 
-* when legislator sponsors a bill
-* when legislator votes
-
+* Someone I follow introduces a bill
+* Someone I follow votes (significant votes only)
