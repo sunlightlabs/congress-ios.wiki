@@ -19,18 +19,18 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 ### Types of notifications
 
-#### For *bills* you follow
+#### A bill I follow...
 
-* Action is taken on a bill I follow (significant actions only) (bill/action)
-* A vote is taken on a bill I follow (significant votes only) (bill/vote)
-* A bill I follow is scheduled for floor action (bill/upcoming)
+* Is acted upon (significant actions only) (bill/action)
+* Is voted on (significant votes only) (bill/vote)
+* Is scheduled for floor action (bill/upcoming)
 
-#### For *committees* you follow
+#### A committee I follow...
 
-* A bill is referred to a committee I follow (committee/bill/referred)
+* Has a bill referred to it (committee/bill/referred)
 
-#### For *legislators* you follow
+#### A legislator I follow...
 
-* Someone I follow sponsors a bill that is scheduled for floor action (legislator/sponsor/upcoming)
-* Someone I follow introduces a bill (legislator/sponsor/introduction)
-* Someone I follow votes (significant votes only) (legislator/vote)
+* Introduces a bill (legislator/sponsor/introduction)
+* Votes (significant votes only) (legislator/vote)
+* Sponsors a bill that is scheduled for floor action (legislator/sponsor/upcoming)
