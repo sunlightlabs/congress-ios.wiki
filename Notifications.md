@@ -21,10 +21,23 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 #### A bill I follow...
 
-* Is acted upon (significant actions only) (bill/action)
-* Is voted on (significant votes only) (bill/vote)
+* Is acted upon
+
+    Type: bill/action
+
+    Criteria: */bills* where *last_action_at* > date of last import **and** actions where *acted_at* is greater than date time of last import **and** action *type* is one of "vetoed", "topresident", or "enacted"
+
+* Is voted on
+
+    Type: bill/vote
+
+    Criteria: */bills* where *last_action_at* > date of last import **and** actions where *acted_at* is greater than date time of last import **and** action *type* is one of "vote", "vote-aux"
+
 * Is scheduled for floor action
+
     Type: bill/upcoming
+
+    Criteria: */upcoming_bills* where *legislative_day* is greater than or equal to today.
 
 #### A committee I follow...
 
