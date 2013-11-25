@@ -21,19 +21,19 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 #### A bill I follow...
 
-* Is acted upon
+* **Is acted upon**
 
     Type: bill/action
 
     Criteria: */bills* where *last_action_at* > date of last import **and** actions where *acted_at* is greater than date time of last import **and** action *type* is one of "vetoed", "topresident", or "enacted"
 
-* Is voted on
+* **Is voted on**
 
     Type: bill/vote
 
     Criteria: */bills* where *last_action_at* > date of last import **and** actions where *acted_at* is greater than date time of last import **and** action *type* is one of "vote" or "vote-aux"
 
-* Is scheduled for floor action
+* **Is scheduled for floor action**
 
     Type: bill/upcoming
 
@@ -41,7 +41,11 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 #### A committee I follow...
 
-* Has a bill referred to it (committee/bill/referred)
+* **Has a bill referred to it**
+
+    Type: committee/bill/referred
+
+    Criteria: */bills* where *last_action_at* > date of last import **and** actions where *acted_at* is greater than date time of last import **and** action *type* is "referral" 
 
 #### A legislator I follow...
 
