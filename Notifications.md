@@ -31,7 +31,7 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
     Type: bill/vote
 
-    Criteria: */bills* where *last_action_at* > date of last import **and** actions where *acted_at* is greater than date time of last import **and** action *type* is one of "vote", "vote-aux"
+    Criteria: */bills* where *last_action_at* > date of last import **and** actions where *acted_at* is greater than date time of last import **and** action *type* is one of "vote" or "vote-aux"
 
 * Is scheduled for floor action
 
