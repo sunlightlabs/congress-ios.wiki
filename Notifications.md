@@ -23,7 +23,8 @@ Notifications (batched and unbatched?) will be stored and able to be recalled fo
 
 * Is acted upon (significant actions only) (bill/action)
 * Is voted on (significant votes only) (bill/vote)
-* Is scheduled for floor action (bill/upcoming)
+* Is scheduled for floor action
+    Type: bill/upcoming
 
 #### A committee I follow...
 
