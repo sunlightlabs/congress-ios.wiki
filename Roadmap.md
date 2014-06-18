@@ -1,3 +1,5 @@
+This is for brainstorming features and improvements and prioritizing them. This roadmap should feed milestones and issues in the issue tracker.
+
 ##v1.6 
 
 *Need to come up with a set of features for next version*
