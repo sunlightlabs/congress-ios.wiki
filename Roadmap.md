@@ -1,4 +1,3 @@
-
 ##v1.6 
 
 *Need to come up with a set of features for next version*
@@ -7,8 +6,7 @@
 
 ##Future/Unassigned
 
-- Storage provider for bill text **iOS 8 feature**
-- iPad support
+- Storage provider for bill text **iOS 8 feature** (supercedes #262 ?)
 - OpenCongress emails for legislators
 - Enhanced legislator views
 - Universal search
