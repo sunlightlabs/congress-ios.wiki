@@ -38,6 +38,7 @@ This release will integrate and rebrand as OpenCongress. It will also provide iP
 
 ## Future/Unassigned
 
+- Notifications for hearings of committees you follow?
 - Visualizations of vote breakdowns
 - Switch to use cached GeoJSON #370
 - Link to other bills mentioned in bill summary/titles #107 
